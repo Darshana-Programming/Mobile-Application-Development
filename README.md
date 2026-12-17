@@ -73,9 +73,7 @@ Examples will be organized by week as the course progresses. Each example may in
 
 Submit your own Expo Snack project URL, source code or project ZIP file, and output screenshot through Canvas, as specified in each assignment. Use sample data and never publish passwords, API keys, or confidential information. Acknowledge AI assistance and be prepared to explain your code.
 
-## Textbook
 
-Alexander Benedikt Kuttig, *Professional React Native: Expert techniques and solutions for building high-quality, cross-platform, production-ready apps*, Packt Publishing, 2022.
 
 ## Learning Resources
 
@@ -87,6 +85,4 @@ Alexander Benedikt Kuttig, *Professional React Native: Expert techniques and sol
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
 - [Ollama Documentation](https://docs.ollama.com/)
 
----
 
-Course materials are provided for educational purposes. Refer to Canvas for official assignment requirements, deadlines, and grading information.
